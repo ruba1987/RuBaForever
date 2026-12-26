@@ -1,0 +1,15 @@
+## Interface: 16001
+## Title: RuBa Forever
+## Notes: Unofficial extras for Naowh Forever, in its own settings window.
+## Author: RuBa
+## Version: 0.1.0
+## LoadSavedVariablesFirst: 1
+## Dependencies: NaowhForever
+## OptionalDeps: NaowhForever_Bags, NaowhForever_Market
+## Group: NaowhForever
+## SavedVariables: RuBaForeverDB
+
+Store.lua
+Bridge.lua
+Features\BagText.lua
+Commands.lua
